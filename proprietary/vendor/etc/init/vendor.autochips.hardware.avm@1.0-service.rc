@@ -1,0 +1,5 @@
+service avm_daemon /vendor/bin/hw/vendor.autochips.hardware.avm@1.0-service
+	class hal
+	user system
+	group system
+	capabilities SYS_NICE

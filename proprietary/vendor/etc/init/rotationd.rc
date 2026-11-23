@@ -1,0 +1,7 @@
+on post-fs
+    start rotationd
+
+service rotationd /vendor/bin/rotationd
+    group root system log
+    oneshot
+    disabled

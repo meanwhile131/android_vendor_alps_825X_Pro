@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AudioVolPolicy>
+<priority>
+    <backcar>0</backcar>
+    <voice>1</voice>
+    <btsco>2</btsco>
+    <ring>3</ring>
+    <notification>4</notification>
+    <gis>5</gis>
+    <music>6</music>
+</priority>
+
+<strategy>
+    <backcar_voice>10</backcar_voice>
+    <backcar_btsco>10</backcar_btsco>
+    <backcar_ring>10</backcar_ring>
+    <backcar_notification>25</backcar_notification>
+    <backcar_gis>20</backcar_gis>
+    <backcar_music>20</backcar_music>
+    <voice_btsco>100</voice_btsco>
+    <voice_ring>0</voice_ring>
+    <voice_notification>25</voice_notification>
+    <voice_gis>0</voice_gis>
+    <voice_music>0</voice_music>
+    <btsco_ring>0</btsco_ring>
+    <btsco_notification>25</btsco_notification>
+    <btsco_gis>0</btsco_gis>
+    <btsco_music>0</btsco_music>
+    <ring_notification>100</ring_notification>
+    <ring_gis>100</ring_gis>
+    <ring_music>0</ring_music>
+    <notification_gis>100</notification_gis>
+    <notification_music>100</notification_music>
+    <gis_music>100</gis_music>
+</strategy>
+</AudioVolPolicy>
+
+
+

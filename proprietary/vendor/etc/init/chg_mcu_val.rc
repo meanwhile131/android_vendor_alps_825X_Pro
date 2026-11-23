@@ -1,0 +1,14 @@
+service chg_mcu_val_clr /vendor/bin/chg_mcu_val 0 52
+    disabled
+    oneshot
+
+service chg_mcu_val_set /vendor/bin/chg_mcu_val 1 52
+    disabled
+    oneshot
+
+service chg_ss_val_set /vendor/bin/chg_mcu_val 1 54
+    disabled
+    oneshot
+
+on property:sys.boot_completed=1 && property:persist.vendor.ate=1
+    start chg_mcu_val_set

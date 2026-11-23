@@ -1,0 +1,8 @@
+on fs
+    start einfov
+
+service einfov /vendor/bin/einfov
+    class core
+    disabled
+    user system
+    group system

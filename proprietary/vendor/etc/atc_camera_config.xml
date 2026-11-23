@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CameraConfig>
+	<Provider>
+		<CameraMipiYuv_Main>
+			<CameraId>1</CameraId>
+			<Facing>BACK</Facing>
+			<Rotate>0</Rotate>
+			<Enable>FALSE</Enable>
+		</CameraMipiYuv_Main>
+
+		<CameraMipiYuv_Sub>
+			<CameraId>2</CameraId>
+			<Facing>BACK</Facing>
+			<Rotate>0</Rotate>
+			<Enable>TRUE</Enable>
+		</CameraMipiYuv_Sub>
+
+		<CameraMipiYuv_Main2>
+			<CameraId>3</CameraId>
+			<Facing>BACK</Facing>
+			<Rotate>0</Rotate>
+			<Enable>FALSE</Enable>
+		</CameraMipiYuv_Main2>
+
+		<CameraCVBS>
+			<CameraId>3</CameraId>
+			<Facing>BACK</Facing>
+			<Rotate>0</Rotate>
+			<Enable>TRUE</Enable>
+		</CameraCVBS>
+
+		<CameraColorBar>
+			<CameraId>4</CameraId>
+			<Facing>FRONT</Facing>
+			<Rotate>0</Rotate>
+			<Enable>FALSE</Enable>
+		</CameraColorBar>
+
+		<CameraUSB>
+			<CameraId>5</CameraId>
+			<Facing>BACK</Facing>
+			<Rotate>0</Rotate>
+			<Enable>FALSE</Enable>
+		</CameraUSB>
+
+		<CameraV4L2Yuv>
+			<CameraId>6</CameraId>
+			<Facing>BACK</Facing>
+			<Rotate>0</Rotate>
+			<Enable>FALSE</Enable>
+		</CameraV4L2Yuv>
+
+		<CameraMipiVC>
+			<CameraId>8</CameraId>
+			<Facing>BACK</Facing>
+			<Rotate>0</Rotate>
+			<Enable>FALSE</Enable>
+		</CameraMipiVC>
+	</Provider>
+</CameraConfig>

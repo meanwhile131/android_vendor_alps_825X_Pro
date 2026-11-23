@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ParamUnitDesc version="1.0">
+	<CategoryTypeList>
+		<CategoryType name="HpImpedance">
+			<Category name="Common"/>
+			<Category name="ELBRUS"/>
+		</CategoryType>
+	</CategoryTypeList>
+	<ParamUnit>
+		<Param name="hp_impedance_enable" type="int"/>
+		<Param name="hp_impedance_onboard_resistor" type="int"/>
+		<Param name="hp_impedance_default_idx" type="int"/>
+		<Param name="hp_impedance_threshold_list" type="short_array"/>
+		<Param name="hp_impedance_gain_degrade_list" type="short_array"/>
+	</ParamUnit>
+</ParamUnitDesc>

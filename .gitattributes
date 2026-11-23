@@ -1,0 +1,8 @@
+# Vendor partition blobs must be published byte-for-byte.
+#
+# Do not let git normalize line endings: a global core.autocrlf=input would
+# otherwise turn CRLF into LF when these files are added/committed, and a
+# core.autocrlf=true on the receiving side could change them again on checkout.
+# `-text` marks every path as binary for git's line-ending handling, which also
+# makes this repository independent of each machine's git configuration.
+* -text

@@ -1,0 +1,17 @@
+on fastserver
+    start fastavm_daemon
+
+on init
+    #start fastavm_daemon
+    write /dev/cpuset/foreground/cpus 0-1
+    write /dev/cpuset/foreground/boost/cpus 0-1
+    write /dev/cpuset/background/cpus 0-1
+    write /dev/cpuset/system-background/cpus 0-1
+    write /dev/cpuset/top-app/cpus 0-1
+    write /dev/cpuset/default-cpuset/cpus 0-1
+
+service fastavm_daemon /vendor/bin/hw/vendor.autochips.hardware.fastavm@1.0-service
+    class core
+    user root
+    group root system camera media_rw
+    writepid /dev/cpuset/critical/tasks

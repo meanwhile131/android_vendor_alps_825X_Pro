@@ -1,0 +1,22 @@
+#!/vendor/bin/sh
+
+ate=`getprop "persist.vendor.ate"`
+
+if [ "###1" = "###$ate" ]; then
+    param=$1
+
+    gpio_pin=$2
+
+    if [ "###1" = "###$param" ]; then
+        echo "mode ${gpio_pin} 0" > /sys/devices/platform/1000b000.pinctrl/mt_gpio
+        echo "dir ${gpio_pin} 1" > /sys/devices/platform/1000b000.pinctrl/mt_gpio
+        echo "out ${gpio_pin} 1" > /sys/devices/platform/1000b000.pinctrl/mt_gpio
+    elif [ "###0" = "###$param" ]; then
+        echo "mode ${gpio_pin} 0" > /sys/devices/platform/1000b000.pinctrl/mt_gpio
+        echo "dir ${gpio_pin} 1" > /sys/devices/platform/1000b000.pinctrl/mt_gpio
+        echo "out ${gpio_pin} 0" > /sys/devices/platform/1000b000.pinctrl/mt_gpio
+    fi
+    exit 0
+else
+    exit 1
+fi

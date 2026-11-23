@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<qb_list>
+<!-- white list-->
+        <app_whitelist name="android" />
+        <app_whitelist name="com.android.basicsmsreceiver" />
+        <app_whitelist name="com.android.bluetooth" />
+        <app_whitelist name="com.android.calendar" />
+        <app_whitelist name="com.android.calculator2" />
+        <app_whitelist name="com.android.contacts" />
+        <app_whitelist name="com.android.defcontainer" />
+        <app_whitelist name="com.android.documentsui" />
+        <app_whitelist name="com.android.email" />
+        <app_whitelist name="com.android.fmradio" />
+        <app_whitelist name="com.android.gallery3d" />
+        <app_whitelist name="com.android.inputmethod.latin" />
+        <app_whitelist name="com.android.keychain" />
+        <app_whitelist name="com.android.location.fused" />
+        <app_whitelist name="com.android.mms" />
+        <app_whitelist name="com.android.mms.service" />
+        <app_whitelist name="com.android.musicfx" />
+        <app_whitelist name="com.android.music" />
+        <app_whitelist name="com.android.phone" />
+        <app_whitelist name="com.android.providers.applications" />
+        <app_whitelist name="com.android.providers.blockednumber" />
+        <app_whitelist name="com.android.providers.calendar" />
+        <app_whitelist name="com.android.providers.contacts" />
+        <app_whitelist name="com.android.providers.downloads" />
+        <app_whitelist name="com.android.providers.downloads.ui" />
+        <app_whitelist name="com.android.providers.drm" />
+        <app_whitelist name="com.android.providers.media" />
+        <app_whitelist name="com.android.providers.phone" />
+        <app_whitelist name="com.android.providers.settings" />
+        <app_whitelist name="com.android.providers.telephony" />
+        <app_whitelist name="com.android.providers.userdictionary" />
+        <app_whitelist name="com.android.quicksearchbox" />
+        <app_whitelist name="com.android.settings" />
+        <app_whitelist name="com.android.smspush" />
+        <app_whitelist name="com.android.speechrecorder" />
+        <app_whitelist name="com.android.systemui" />
+        <app_whitelist name="com.android.videoeditor" />
+        <app_whitelist name="com.android.voicedialer" />
+        <app_whitelist name="com.android.wallpaper.livepicker" />
+        <app_whitelist name="com.android.wallpaperpicker" />
+        <app_whitelist name="com.autochips.android.atcLocationService" />
+        <app_whitelist name="com.mediatek.op01.plugin" />
+        <app_whitelist name="com.mediatek.ims" />
+        <app_whitelist name="com.mediatek.wfo.impl" /><!-- hj add for ims crash-->
+        <app_whitelist name="com.mediatek.settings.op01" />
+        <app_whitelist name="com.autochips.gpsquickboot" />
+        <app_whitelist name="android.ext.services" />
+        <app_whitelist name="android.process.acore" />
+        <app_whitelist name="com.android.dialer" />
+        <app_whitelist name="system" />
+        <app_whitelist name="com.autochips.systemstateschecker" />
+	<app_whitelist name="com.autochips.avmplayer" />
+        <app_whitelist name="com.autochips.carplay" />
+        <app_whitelist name="com.autochips.carplayapp" />
+        <app_whitelist name="ru.yandex.yandexnavi" />
+        <app_whitelist name="news.androidtv.launchonboot" />
+
+       <!-- scj add list-->
+        <app_whitelist name="com.ts.myvoice" />  
+        <app_whitelist name="com.ts.car.client" />  
+        <app_whitelist name="com.google.android.apps.inputmethod.zhuyin" />
+        <app_whitelist name="com.iflytek.inputmethod" /> 
+        <app_whitelist name="com.sohu.inputmethod.sogou" />  
+        <app_whitelist name="com.ts.carplayapp" />
+        <app_whitelist name="com.ts.MainUI" />
+        <app_whitelist name="com.android.launcher" /> 
+        <app_whitelist name="com.android.launcher2" />
+        <app_whitelist name="com.android.launcher3" />
+        <app_whitelist name="com.forfan.xfapp" />
+        <app_whitelist name="com.ts.widget" />
+         
+</qb_list>

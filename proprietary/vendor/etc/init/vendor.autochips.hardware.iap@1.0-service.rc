@@ -1,0 +1,4 @@
+service iapd /vendor/bin/hw/vendor.autochips.hardware.iap@1.0-service
+    class hal
+    user system
+    group system
