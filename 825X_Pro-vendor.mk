@@ -30,6 +30,7 @@ PRODUCT_COPY_FILES += \
     vendor/alps/825X_Pro/proprietary/lib/libmediaextractor.so:system/lib/libmediaextractor.so \
     vendor/alps/825X_Pro/proprietary/lib/libstagefright_codecbase.so:system/lib/libstagefright_codecbase.so \
     vendor/alps/825X_Pro/proprietary/lib/libstagefright_wfd_mtk.so:system/lib/libstagefright_wfd_mtk.so \
+    vendor/alps/825X_Pro/proprietary/lib/libts59xhw.so:system/lib/libts59xhw.so \
     vendor/alps/825X_Pro/proprietary/lib/vendor.mediatek.hardware.mms@1.0.so:system/lib/vendor.mediatek.hardware.mms@1.0.so \
     vendor/alps/825X_Pro/proprietary/lib/vendor.mediatek.hardware.mms@1.1.so:system/lib/vendor.mediatek.hardware.mms@1.1.so \
     vendor/alps/825X_Pro/proprietary/lib/vendor.mediatek.hardware.nvram@1.0.so:system/lib/vendor.mediatek.hardware.nvram@1.0.so \
@@ -1135,47 +1136,47 @@ PRODUCT_COPY_FILES += \
     vendor/alps/825X_Pro/proprietary/vendor/odm/etc/vintf/manifest_qsqs:$(TARGET_COPY_OUT_VENDOR)/odm/etc/vintf/manifest_qsqs \
     vendor/alps/825X_Pro/proprietary/vendor/odm/etc/vintf/manifest_ss:$(TARGET_COPY_OUT_VENDOR)/odm/etc/vintf/manifest_ss \
     vendor/alps/825X_Pro/proprietary/vendor/odm/etc/vintf/manifest_tsts:$(TARGET_COPY_OUT_VENDOR)/odm/etc/vintf/manifest_tsts \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/crazy.libchrome.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/crazy.libchrome.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/libchrome.1847.114.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/libchrome.1847.114.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/libchrome.1916.122.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/libchrome.1916.122.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/libchrome.1916.138.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/libchrome.1916.138.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/libchrome.1916.141.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/libchrome.1916.141.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/libchrome.1985.122.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/libchrome.1985.122.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/libchrome.1985.128.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/libchrome.1985.128.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/libchrome.1985.131.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/libchrome.1985.131.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/libchrome.1985.135.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/libchrome.1985.135.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/libchrome.2062.117.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/libchrome.2062.117.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/libchrome.2125.102.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/libchrome.2125.102.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/libchrome.2125.114.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/libchrome.2125.114.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/libchrome.2171.37.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/libchrome.2171.37.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/libchrome.2171.59.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/libchrome.2171.59.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/libchromeview.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/libchromeview.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Chrome/lib/arm/libchromium_android_linker.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Chrome/lib/arm/libchromium_android_linker.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/ES_sign/lib/arm/libmyaes.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/ES_sign/lib/arm/libmyaes.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/EasyConnected/lib/arm/libECSDK.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/EasyConnected/lib/arm/libECSDK.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/EasyConnected/lib/arm/libecgl2jni.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/EasyConnected/lib/arm/libecgl2jni.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/EasyConnected/lib/arm/libecgl2jni_vfpv3.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/EasyConnected/lib/arm/libecgl2jni_vfpv3.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/EasyConnected/lib/arm/libmDNSEmbedded.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/EasyConnected/lib/arm/libmDNSEmbedded.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/EasyConnected/lib/arm/libmediaserver.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/EasyConnected/lib/arm/libmediaserver.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Google-Maps/lib/arm/libcronet.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Google-Maps/lib/arm/libcronet.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/Google-Maps/lib/arm/libgmm-jni.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/Google-Maps/lib/arm/libgmm-jni.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/SRV_Upgrade/lib/arm/libSUNODDTOOL.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/SRV_Upgrade/lib/arm/libSUNODDTOOL.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/youtube/lib/arm/libcronet.62.0.3202.13.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/youtube/lib/arm/libcronet.62.0.3202.13.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/youtube/lib/arm/libdrishti_jni_native.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/youtube/lib/arm/libdrishti_jni_native.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/youtube/lib/arm/libfilterframework_jni.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/youtube/lib/arm/libfilterframework_jni.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/youtube/lib/arm/libgvr.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/youtube/lib/arm/libgvr.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/youtube/lib/arm/libgvr_audio.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/youtube/lib/arm/libgvr_audio.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/youtube/lib/arm/libluajit.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/youtube/lib/arm/libluajit.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/youtube/lib/arm/libmoxie.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/youtube/lib/arm/libmoxie.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/youtube/lib/arm/libvpx.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/youtube/lib/arm/libvpx.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/youtube/lib/arm/libvpxJNI.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/youtube/lib/arm/libvpxJNI.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/youtube/lib/arm/libwebp_android.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/youtube/lib/arm/libwebp_android.so \
-    vendor/alps/825X_Pro/proprietary/vendor/priv-app/youtube/lib/arm/libyoga.so:$(TARGET_COPY_OUT_VENDOR)/priv-app/youtube/lib/arm/libyoga.so \
-    vendor/alps/825X_Pro/proprietary/vendor/res/images/lcd_test_00.png:$(TARGET_COPY_OUT_VENDOR)/res/images/lcd_test_00.png \
-    vendor/alps/825X_Pro/proprietary/vendor/res/images/lcd_test_01.png:$(TARGET_COPY_OUT_VENDOR)/res/images/lcd_test_01.png \
-    vendor/alps/825X_Pro/proprietary/vendor/res/images/lcd_test_02.png:$(TARGET_COPY_OUT_VENDOR)/res/images/lcd_test_02.png \
-    vendor/alps/825X_Pro/proprietary/vendor/res/sound/CA2CA.ogg:$(TARGET_COPY_OUT_VENDOR)/res/sound/CA2CA.ogg \
-    vendor/alps/825X_Pro/proprietary/vendor/res/sound/CADetected.ogg:$(TARGET_COPY_OUT_VENDOR)/res/sound/CADetected.ogg \
-    vendor/alps/825X_Pro/proprietary/vendor/res/sound/ringtone.wav:$(TARGET_COPY_OUT_VENDOR)/res/sound/ringtone.wav \
-    vendor/alps/825X_Pro/proprietary/vendor/res/sound/testpattern1.wav:$(TARGET_COPY_OUT_VENDOR)/res/sound/testpattern1.wav \
+    vendor/alps/825X_Pro/proprietary/vendor/lib/modules/bt_drv.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/bt_drv.ko \
+    vendor/alps/825X_Pro/proprietary/vendor/lib/modules/fmradio_drv.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/fmradio_drv.ko \
+    vendor/alps/825X_Pro/proprietary/vendor/lib/modules/fpsgo.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/fpsgo.ko \
+    vendor/alps/825X_Pro/proprietary/vendor/lib/modules/gps_drv.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/gps_drv.ko \
+    vendor/alps/825X_Pro/proprietary/vendor/lib/modules/met.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/met.ko \
+    vendor/alps/825X_Pro/proprietary/vendor/lib/modules/wlan_drv_gen4m.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/wlan_drv_gen4m.ko \
+    vendor/alps/825X_Pro/proprietary/vendor/lib/modules/wmt_chrdev_wifi.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/wmt_chrdev_wifi.ko \
+    vendor/alps/825X_Pro/proprietary/vendor/lib/modules/wmt_drv.ko:$(TARGET_COPY_OUT_VENDOR)/lib/modules/wmt_drv.ko \
+    vendor/alps/825X_Pro/proprietary/vendor/lib/hw/android.hardware.audio@4.0-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.audio@4.0-impl-mediatek.so \
+    vendor/alps/825X_Pro/proprietary/vendor/lib/hw/android.hardware.light@2.0-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.light@2.0-impl-mediatek.so \
+    vendor/alps/825X_Pro/proprietary/vendor/lib64/hw/android.hardware.audio@4.0-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.audio@4.0-impl-mediatek.so \
+    vendor/alps/825X_Pro/proprietary/vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.bluetooth@1.0-impl-mediatek.so \
+    vendor/alps/825X_Pro/proprietary/vendor/lib64/hw/android.hardware.camera.provider@2.4-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.camera.provider@2.4-impl-mediatek.so \
+    vendor/alps/825X_Pro/proprietary/vendor/lib64/hw/android.hardware.light@2.0-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.light@2.0-impl-mediatek.so \
+    vendor/alps/825X_Pro/proprietary/vendor/lib/libdrm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdrm.so \
+    vendor/alps/825X_Pro/proprietary/vendor/lib/libpixelflinger.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpixelflinger.so \
+    vendor/alps/825X_Pro/proprietary/vendor/lib/libtinycompress.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtinycompress.so \
+    vendor/alps/825X_Pro/proprietary/vendor/lib64/libdrm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdrm.so \
+    vendor/alps/825X_Pro/proprietary/vendor/lib64/libpixelflinger.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpixelflinger.so \
+    vendor/alps/825X_Pro/proprietary/vendor/lib64/libtinycompress.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtinycompress.so \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.bluetooth.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.bluetooth.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.sensor.light.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.light.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.sensor.proximity.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.proximity.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.sensor.compass.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.compass.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.software.midi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.midi.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.software.verified_boot.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.verified_boot.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.telephony.gsm.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.gsm.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.touchscreen.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.touchscreen.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.location.gps.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.location.gps.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/handheld_core_hardware.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/handheld_core_hardware.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.camera.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/pms_sysapp_removable_vendor_list.txt:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/pms_sysapp_removable_vendor_list.txt \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.wifi.direct.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.direct.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.wifi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.audio.low_latency.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.audio.low_latency.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.opengles.aep.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.opengles.aep.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.usb.accessory.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.accessory.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.sensor.stepcounter.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.stepcounter.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.sensor.barometer.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.barometer.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.software.live_wallpaper.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.live_wallpaper.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.bluetooth_le.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.bluetooth_le.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.sensor.stepdetector.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.stepdetector.xml \
+    vendor/alps/825X_Pro/proprietary/vendor/etc/permissions/android.hardware.sensor.accelerometer.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.sensor.accelerometer.xml \
     vendor/alps/825X_Pro/proprietary/vendor/ueventd.rc:$(TARGET_COPY_OUT_VENDOR)/ueventd.rc
