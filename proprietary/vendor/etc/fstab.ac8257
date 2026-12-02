@@ -9,7 +9,7 @@
 
 /dev/block/platform/bootdevice/by-name/vendor /vendor ext4 ro wait,recoveryonly
 # 141 "vendor/mediatek/proprietary/hardware/fstab/ac8257/fstab.in.ac8257"
-/dev/block/platform/bootdevice/by-name/cache /cache ext4 noatime,nosuid,nodev,noauto_da_alloc,discard wait,check,formattable
+/dev/block/platform/bootdevice/by-name/cache /cache ext4 noatime,nosuid,nodev,noauto_da_alloc,discard wait,check,formattable,nofail
 
 
 /dev/block/platform/bootdevice/by-name/userdata /data ext4 noatime,nosuid,nodev,noauto_da_alloc,errors=remount-ro,autoformat wait,check,quota,reservedsize=128M,formattable,resize
