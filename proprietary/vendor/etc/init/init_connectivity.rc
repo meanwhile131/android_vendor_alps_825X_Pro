@@ -7,11 +7,13 @@ service wmt_loader /vendor/bin/wmt_loader
     class core
     user system
     group system
+    seclabel u:r:init:s0
     oneshot
 
 service wmt_launcher /vendor/bin/wmt_launcher -p /vendor/firmware/
     user system
     group system
+    seclabel u:r:init:s0
     class core
 
 on property:ro.build.type=eng
