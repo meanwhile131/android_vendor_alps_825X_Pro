@@ -169,3 +169,6 @@
 #camera
 /dev/camera-isp           0660   system     camera
 /dev/kd_camera_hw         0660   system     camera
+
+# backup-camera (AutoChips backcar); backcar_daemon runs as system
+/dev/backcardrv           0660   system     system
